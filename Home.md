@@ -21,7 +21,7 @@ You can run lines of code in a script by selecting the lines with the cursor and
 The data you load and statistics that are generated are stored in what is referred to as the `environment`. The environment is a place for R to store data and results and can be viewed in Rstudio in the top right panel. You can use the environment to quickly check if the code ran successfully, if a result is missing while you did run the code, something went wrong. If this happens you can try and figure out where the problem is or ask one of the assistants for help. 
 
 ## Installing Java
-For the Single cell tutorial Java is also required. If you are following the other tutorials you can skip this step. If you do not have Java installed you can go to to following link and download it:
+For the Single cell tutorial Java is also required. If you are following the other tutorials you can skip this step. If you do not have Java installed you can go to to following link and download it, please make sure you download the version for your operating system:
 
 http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html
 
