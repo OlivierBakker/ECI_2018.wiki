@@ -55,3 +55,8 @@ http://bioinfo.umassmed.edu/bootstrappers/bootstrappers-courses/courses/rCourse/
 4) When installing packages I see lots of red text, is this bad?
 `No, usually this is not a problem. Only if it says `error` or `warning` there is a problem.`
 `Please make sure you read the black text though, this is usually important when installing packages.`
+
+5) I am getting an error: "error setting default locale"
+Run the following code, afterwards restart R
+
+`system('defaults write org.R-project.R force.LANG en_US.UTF-8')`
