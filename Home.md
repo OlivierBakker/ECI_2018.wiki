@@ -34,8 +34,12 @@ Although R has a lot of functionality on it's own there are many packages (also 
 Once a package has been installed you can load it using the function `library("package")`. For packages used in this tutorial the code for installing and loading is provided.  
 
 ## Running the tutorial
+Please make sure you get the installation of R, installing and loading of packages to work before continuing with the tutorial, if these are not completed successfully, the rest of the code will not work.
 
-Please make sure you get the installation of R, installing and loading of packages to work before continuing with the tutorial, if these are not completed successfully, the rest of the code will not work. 
+## Updating R
+If you have R installed already make sure the version is at least 3.3 to make sure everything will run. Older versions might not work properly. If you have an older version please update it to the latest version. The following link details how to update R.
+
+http://bioinfo.umassmed.edu/bootstrappers/bootstrappers-courses/courses/rCourse/Additional_Resources/Updating_R.html
 
 ## Frequently asked questions / useful tips
 
