@@ -38,13 +38,13 @@ You can run the function `dev.off()` or press the broom button (located on the t
 
 2) My plots are really small and hard to read
 
-In the plot panel in Rstudio you can click the zoom button to enlarge
+* * In the plot panel in Rstudio you can click the zoom button to enlarge
 
 3) I am getting '[a/s/n]' when installing packages, what do I do?
 
-This means it needs to update some already install packages, "a" means to update all packages
+* * This means it needs to update some already install packages, "a" means to update all packages
 
 4) When installing packages I see lots of red text, is this bad?
 
-No, ususually this is not a problem. Only if it says `error` or `warning` there is a problem.
+* * No, ususually this is not a problem. Only if it says `error` or `warning` there is a problem.
 Please make sure you read the black text though, this is usually important when installing packages.
